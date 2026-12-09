@@ -16,12 +16,12 @@
   --df-gutter: clamp(20px, 4vw, 48px);
 }
 
-/* Linen canvas behind every page, lit from above */
+/* Plaster-wall canvas behind every page */
 html body {
   font-family: var(--df-sans);
   color: var(--df-ink);
-  background: url("./assets/linen.png") #efede7;
-  background-size: 900px auto;
+  background: url("./assets/plaster.jpg") #efefed;
+  background-size: 1024px auto;
 }
 
 :focus-visible {
@@ -151,5 +151,5 @@ body .df-why .df-why-text h2 {
 
 /* Phones: a finer weave so small text stays easy to read */
 @media (max-width: 760px) {
-  html body { background-size: 560px auto; }
+  html body { background-size: 700px auto; }
 }
