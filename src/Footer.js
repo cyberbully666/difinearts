@@ -1,6 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import logo from "./assets/logo-silver.png";
+import logo from "./assets/logo-silver-footer.png";
 import "./Footer.css";
 
 const EMAIL = "difinearts.official@gmail.com";
