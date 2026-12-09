@@ -1,9 +1,7 @@
 .df-footer {
-  /* Same linen as the page, one shade deeper, so the logo sits natively on it */
-  background: url("./assets/linen.png") #d6d3c9;
-  background-size: 900px auto;
-  background-blend-mode: multiply;
-  border-top: 1px solid #c4c0b4;
+  /* Flat colour, identical to the header bar, so the logo sits on it exactly as it does there */
+  background: #e8e5dd;
+  border-top: 1px solid var(--df-line);
   color: #3b3a36;
   font-family: var(--df-sans);
   font-size: 15px;
@@ -70,7 +68,7 @@
 }
 
 .df-footer-base {
-  border-top: 1px solid #bfbbaf;
+  border-top: 1px solid var(--df-line);
 }
 
 .df-footer-base p {
