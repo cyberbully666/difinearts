@@ -18,12 +18,14 @@
   width: 100%;
   height: 100%;
   display: block;
+  object-fit: cover;
+  object-position: 50% 100%;
 }
 
 .df-why-text {
   position: absolute;
-  left: 23.5%;
-  width: 58.2%;
+  left: 23.2%;
+  width: 54%;
   top: 3%;
   text-align: center;
   color: var(--df-ink);
