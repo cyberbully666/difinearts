@@ -26,7 +26,7 @@ export default function WhyArt() {
       <div className="df-section-head">
         <h2 id="df-why-title">Why art at work</h2>
       </div>
-      <ul className="df-steps df-reasons">
+      <ul className="df-steps df-why-list">
         {POINTS.map((p) => (
           <li key={p.title}>
             <h3>{p.title}</h3>
