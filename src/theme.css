@@ -20,10 +20,8 @@
 html body {
   font-family: var(--df-sans);
   color: var(--df-ink);
-  background:
-    radial-gradient(ellipse 75% 520px at 50% 0, rgba(255, 255, 255, 0.45), rgba(255, 255, 255, 0)),
-    url("./assets/linen.png") #e4e1d9;
-  background-size: auto, 900px auto;
+  background: url("./assets/linen.png") #efede7;
+  background-size: 900px auto;
 }
 
 :focus-visible {
@@ -150,5 +148,5 @@ body .df-why .df-why-text h2 {
 
 /* Phones: a finer weave so small text stays easy to read */
 @media (max-width: 760px) {
-  html body { background-size: auto, 560px auto; }
+  html body { background-size: 560px auto; }
 }
