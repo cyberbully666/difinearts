@@ -21,8 +21,9 @@ html body {
   font-family: var(--df-sans);
   color: var(--df-ink);
   background:
-    radial-gradient(ellipse 75% 520px at 50% 0, rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0)),
-    url("./assets/linen.png") #f1f1ef;
+    radial-gradient(ellipse 75% 520px at 50% 0, rgba(255, 255, 255, 0.45), rgba(255, 255, 255, 0)),
+    url("./assets/linen.png") #e4e1d9;
+  background-size: auto, 900px auto;
 }
 
 :focus-visible {
