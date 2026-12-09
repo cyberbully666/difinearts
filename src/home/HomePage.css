@@ -416,17 +416,48 @@
     max-height: none;
   }
 
-  .df-hero-text {
-    padding: 48px var(--df-gutter) 40px;
+  /* Phones and small tablets: show the art first, then the words. */
+  .df-hero-wall {
+    order: -1;
+    min-height: 0;
+    padding: 28px 24px 64px;
   }
 
-  .df-hero-wall {
-    min-height: 440px;
-    padding: 40px 24px 84px;
+  .df-hero-wall::after {
+    height: 18px;
+  }
+
+  .df-hero-dots {
+    bottom: 26px;
   }
 
   .df-hung img {
-    max-height: 340px;
+    max-height: min(42vh, 340px);
+    max-width: 100%;
+  }
+
+  .df-label {
+    margin-top: 14px;
+    min-width: 0;
+    padding: 8px 12px;
+  }
+
+  .df-hero-text {
+    padding: 32px var(--df-gutter) 44px;
+  }
+
+  .df-hero h1 {
+    font-size: clamp(34px, 9vw, 46px);
+    max-width: 14ch;
+  }
+
+  .df-hero-lead {
+    margin-top: 18px !important;
+    font-size: 17px;
+  }
+
+  .df-hero-actions {
+    margin-top: 24px;
   }
 
   .df-ways,
