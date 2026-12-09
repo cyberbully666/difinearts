@@ -28,9 +28,9 @@ export default function WhyArt() {
         <img
           className="df-why-scene"
           src={scene}
-          alt="A visitor standing in front of a tall white gallery wall in a bright hall"
-          width="1600"
-          height="1413"
+          alt="A visitor standing in front of a tall white wall in a bright, open gallery hall"
+          width="1335"
+          height="1178"
           loading="lazy"
           decoding="async"
         />
