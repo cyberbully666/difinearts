@@ -108,6 +108,7 @@ function Scene() {
       <rect x="313" y="984" width="777" height="10" fill="#000" opacity="0.07" />
 
       {/* the visitor, seen from behind */}
+      <g transform="translate(0 24)">
       <ellipse cx="690" cy="1142" rx="96" ry="13" fill="#000" opacity="0.5" filter="url(#dfw-blur)" />
       <path d="M652 962 L690 962 L688 1122 L660 1122 Z" fill="#cdced0" />
       <path d="M690 962 L728 962 L722 1122 L694 1122 Z" fill="#c4c5c7" />
@@ -120,6 +121,7 @@ function Scene() {
       <circle cx="747" cy="916" r="7" fill="#e6c3ab" />
       <ellipse cx="690" cy="806" rx="9" ry="13" fill="#e6c3ab" />
       <path d="M667 768 C662 730 718 728 713 768 C717 802 719 832 706 846 L675 846 C662 832 664 802 667 768 Z" fill="#6a4a38" />
+      </g>
     </svg>
   );
 }
