@@ -2,7 +2,7 @@
   position: sticky;
   top: 0;
   z-index: 50;
-  background: var(--df-white);
+  background: rgba(244, 244, 242, 0.97);
   border-bottom: 1px solid var(--df-line);
   font-family: var(--df-sans);
 }
@@ -26,6 +26,7 @@
   width: auto;
   height: 46px;
   object-fit: contain;
+  filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.2));
 }
 
 .df-nav-links {
@@ -58,7 +59,7 @@
    full-screen menu inside the bar. */
 @media (min-width: 821px) {
   .df-nav {
-    background: rgba(255, 255, 255, 0.96);
+    background: rgba(244, 244, 242, 0.9);
     backdrop-filter: saturate(140%) blur(6px);
   }
 }

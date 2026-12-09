@@ -2,6 +2,7 @@ import React, { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import artists from "../artists";
 import "./HomePage.css";
+import WhyArt from "./WhyArt";
 
 const EMAIL = "difinearts.official@gmail.com";
 const curatorMail = `mailto:${EMAIL}?subject=${encodeURIComponent(
@@ -44,21 +45,6 @@ const STEPS = [
   {
     title: "It changes every two months",
     text: "A new exhibition arrives, so the space keeps surprising the people who use it every day.",
-  },
-];
-
-const REASONS = [
-  {
-    title: "A place people want to be",
-    text: "Original art makes an office feel considered and alive, for your team and for every visitor.",
-  },
-  {
-    title: "Something new to talk about",
-    text: "Each exhibition sparks conversation and introduces people to artists they would not otherwise meet.",
-  },
-  {
-    title: "Your culture, on the walls",
-    text: "Every collection is chosen to reflect who you are as a company, and it evolves as you do.",
   },
 ];
 
@@ -193,20 +179,7 @@ export default function HomePage() {
       </section>
 
       {/* ---------- Why art at work ---------- */}
-      <section className="df-section">
-        <div className="df-section-head">
-          <h2>Why art at work</h2>
-          <p>Bare walls say nothing. Original art says a great deal about the people behind them.</p>
-        </div>
-        <div className="df-reasons">
-          {REASONS.map((r) => (
-            <div key={r.title}>
-              <h3>{r.title}</h3>
-              <p>{r.text}</p>
-            </div>
-          ))}
-        </div>
-      </section>
+      <WhyArt />
 
       {/* ---------- Two audiences ---------- */}
       <section className="df-paths">

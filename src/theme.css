@@ -16,9 +16,13 @@
   --df-gutter: clamp(20px, 4vw, 48px);
 }
 
-body {
+/* Linen canvas behind every page, lit from above */
+html body {
   font-family: var(--df-sans);
   color: var(--df-ink);
+  background:
+    radial-gradient(ellipse 75% 520px at 50% 0, rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0)),
+    url("./assets/linen.png") #f1f1ef;
 }
 
 :focus-visible {
