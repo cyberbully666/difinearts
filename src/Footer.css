@@ -1,6 +1,10 @@
 .df-footer {
-  background: var(--df-ink);
-  color: #d9d8d3;
+  /* Same linen as the page, one shade deeper, so the logo sits natively on it */
+  background: url("./assets/linen.png") #d6d3c9;
+  background-size: 900px auto;
+  background-blend-mode: multiply;
+  border-top: 1px solid #c4c0b4;
+  color: #3b3a36;
   font-family: var(--df-sans);
   font-size: 15px;
   line-height: 1.7;
@@ -28,14 +32,14 @@
   font-family: var(--df-serif);
   font-size: 21px;
   line-height: 1.35;
-  color: var(--df-white);
+  color: var(--df-ink);
 }
 
 .df-footer h2 {
   font-family: var(--df-sans);
   font-size: 15px;
   font-weight: 600;
-  color: var(--df-white);
+  color: var(--df-ink);
   margin: 4px 0 14px;
 }
 
@@ -55,18 +59,18 @@
 }
 
 .df-footer a {
-  color: #d9d8d3;
+  color: #3b3a36;
   text-decoration: none;
   border-bottom: 1px solid transparent;
 }
 
 .df-footer a:hover {
-  color: var(--df-white);
-  border-bottom-color: var(--df-white);
+  color: var(--df-ink);
+  border-bottom-color: var(--df-ink);
 }
 
 .df-footer-base {
-  border-top: 1px solid #3a3a37;
+  border-top: 1px solid #bfbbaf;
 }
 
 .df-footer-base p {
@@ -74,7 +78,7 @@
   margin: 0 auto;
   padding: 20px var(--df-gutter);
   font-size: 13px;
-  color: #9d9c97;
+  color: #6b6a64;
 }
 
 @media (max-width: 900px) {
