@@ -150,3 +150,8 @@ body .df-why .df-why-text h2 {
 
 /* Display font for this preview: Poppins */
 :root { --df-display: "Poppins", "Karla", Arial, sans-serif; --df-display-weight: 600; --df-display-track: -0.025em; --df-display-lh: 1.1; }
+
+/* Phones: a finer weave so small text stays easy to read */
+@media (max-width: 760px) {
+  html body { background-size: auto, 560px auto; }
+}
