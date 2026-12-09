@@ -463,3 +463,8 @@
     align-self: center;
   }
 }
+
+/* Why art at work: darker body text so it reads clearly over the plaster */
+.df-why-list p {
+  color: #3a3a37;
+}
