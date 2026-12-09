@@ -1,6 +1,4 @@
 import React from "react";
-import "./WhyArt.css";
-import scene from "../assets/why-art.webp";
 
 const POINTS = [
   {
@@ -21,32 +19,21 @@ const POINTS = [
   },
 ];
 
+// Same layout as the rest of the page: left-aligned heading, then a row of four.
 export default function WhyArt() {
   return (
-    <section className="df-why" aria-labelledby="df-why-title">
-      <div className="df-why-stage">
-        <img
-          className="df-why-scene"
-          src={scene}
-          alt="A visitor standing in front of a tall white wall in a bright, open gallery hall"
-          width="1335"
-          height="1178"
-          loading="lazy"
-          decoding="async"
-        />
-        <div className="df-why-text">
-          <h2 id="df-why-title">Why art at work</h2>
-          <span className="df-why-rule" aria-hidden="true" />
-          <ul>
-            {POINTS.map((p) => (
-              <li key={p.title}>
-                <h3>{p.title}</h3>
-                <p>{p.text}</p>
-              </li>
-            ))}
-          </ul>
-        </div>
+    <section className="df-section df-why" aria-labelledby="df-why-title">
+      <div className="df-section-head">
+        <h2 id="df-why-title">Why art at work</h2>
       </div>
+      <ul className="df-steps df-reasons">
+        {POINTS.map((p) => (
+          <li key={p.title}>
+            <h3>{p.title}</h3>
+            <p>{p.text}</p>
+          </li>
+        ))}
+      </ul>
     </section>
   );
 }
