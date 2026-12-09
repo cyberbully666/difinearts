@@ -147,3 +147,8 @@ body .df-why .df-why-text h2 {
 @media (max-width: 820px) {
   body .df-nav-links a:not(.df-btn) { font-family: var(--df-display); font-weight: var(--df-display-weight); letter-spacing: var(--df-display-track); font-size: 34px; }
 }
+
+/* Phones: a finer weave so small text stays easy to read */
+@media (max-width: 760px) {
+  html body { background-size: auto, 560px auto; }
+}
